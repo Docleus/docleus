@@ -63,7 +63,7 @@ workflow artifacts, or changing a release. Set `publish: true` only after the
 publication has been explicitly approved; that run rebuilds and tests before
 publishing. `container-release.json` records the exact published source commit, archive checksum and base-image digest used by the container workflow. Its source pins are updated through a separate PR after the complete source archive is published and verified.
 
-`container-release.json` pins the published `0.0.14` complete source archive
+`container-release.json` pins the published `0.0.15` complete source archive
 and its exact distribution source commit. The workflow commit records those
 pins while the product sources remain frozen in that archive.
 The pinned Node base image is unchanged. Image validation and publication use

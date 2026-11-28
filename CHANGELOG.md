@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.0.15 - 2026-11-29
+
+### Patch fixes
+
+- Preserve adjacent nested lists whose items begin with thematic breaks during Markdown export.
+- Preserve title and body input when the first inline title write moves to a change-request branch, including failed title writes.
+- Keep manual branch navigation isolated from delayed writes and saved base revisions.
+- Keep delayed writes on an earlier page from navigating and replacing the current editor, and retain pending body input during active tree operations.
+- Cover successful and failed title writes with pending body saves through real Chromium workflows.
+
+### Components and upgrade
+
+- Use core/SDK and all twenty core packages at 0.0.13.
+- Use plugins/template at 0.0.13, except change requests and S3 blobs at 0.0.14.
+- Require core/SDK 0.0.13 for CommonMark and change requests.
+- Pin verified published component sources and checksums. Upgrade the complete image after consistent backups and review runtime-installed overrides.
+
 ## 0.0.14 - 2026-11-29
 
 ### Patch fixes

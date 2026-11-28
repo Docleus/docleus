@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.0.14 - 2026-11-29
+
+### Patch fixes
+
+- Bind OIDC subject identities to their source and issuer, with verified-email recovery for legacy bindings.
+- Revalidate active and passive collaboration clients after login revocation, expiry or permission changes, and retire persisted records for deleted pages during branch flush.
+- Validate conflict resolutions before storage and require resolved content to pass checks and reviews on its new draft head.
+- Retain failed page-title edits, preserve newer input when earlier saves refresh the page, serialize pending title saves, and retry through Done.
+- Scope save feedback to the current page and branch and deliver in-flight editor results to the current callback.
+- Preserve delayed writes on their original editing branch and isolate their saved heads from later editor generations.
+- Preserve independent concurrent organization, space and site settings updates and await initialization before write transactions.
+- Serialize organization deletion with space creation and restore every page from a large deleted subtree.
+- Preserve Markdown list boundaries, GitBook code examples, encoded SUMMARY paths and literal percent filenames.
+- Preserve PostgreSQL passwords and forward all documented OIDC settings in Compose.
+
+### Components and upgrade
+
+- Use core/SDK and all twenty core packages at 0.0.12.
+- Use official plugins/template at 0.0.12, except change requests and S3 blobs at 0.0.13.
+- Require core 0.0.12 for CommonMark and change requests and retain verified historical minimums for other components.
+- Ensure legacy OIDC users have a verified-email sign-in or local password before upgrading.
+- Apply saved conflict resolutions with Update from main and obtain checks and approvals for the resolved head.
+- Record verified component sources and checksums in component-releases.json. Source and container delivery use separately verified artifacts.
+
 ## 0.0.13 - 2026-11-28
 
 ### Patch fixes

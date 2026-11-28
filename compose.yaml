@@ -16,7 +16,8 @@ services:
     ports:
       - "${DOCLEUS_PORT:-3000}:3000"
     environment:
-      DOCLEUS_DATABASE_URL: postgres://docleus:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@postgres:5432/docleus
+      DOCLEUS_DATABASE_URL: postgres://docleus@postgres:5432/docleus
+      PGPASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
       DOCLEUS_PUBLIC_URL: ${DOCLEUS_PUBLIC_URL:-}
       DOCLEUS_TRUST_PROXY: ${DOCLEUS_TRUST_PROXY:-}
       DOCLEUS_SMTP_URL: ${DOCLEUS_SMTP_URL:-}

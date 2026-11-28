@@ -229,3 +229,5 @@ It builds core and every enabled plugin of `bundle.yaml` in the sibling reposito
 ## License
 
 [MIT](LICENSE)
+
+The standard Compose template passes the PostgreSQL password through `PGPASSWORD`. The driver receives the original password without URL decoding, including reserved URL characters.

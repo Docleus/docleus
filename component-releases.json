@@ -1,114 +1,114 @@
 {
   "formatVersion": 1,
-  "distributionVersion": "0.0.15",
+  "distributionVersion": "0.0.16",
   "components": [
     {
       "repository": "Docleus/docleus-core",
-      "version": "0.0.13",
-      "tag": "v0.0.13",
-      "sourceCommit": "515b9c6e1fa63c03e1fb09dbbc25c852a2feab51",
-      "sourceTree": "d932f4e460d16315d8691e90430aa194e4dadd6d",
-      "releaseUrl": "https://github.com/Docleus/docleus-core/releases/tag/v0.0.13",
-      "componentMetadataSha256": "399d3d3b9348279cb2e0831c2e407949d139e943b64fe736c888ac8b9bf1f4fe"
+      "version": "0.0.14",
+      "tag": "v0.0.14",
+      "sourceCommit": "0a7b92065f0d0c8e8efa97a061aa8455f1507a92",
+      "sourceTree": "955ac16b329e5a8f20cd66e4b68f580c38f45097",
+      "releaseUrl": "https://github.com/Docleus/docleus-core/releases/tag/v0.0.14",
+      "componentMetadataSha256": "7937b7f97195dc7636816e2fab7597a24486d86eda96a9ab6d5f96e1e1586ea7"
     },
     {
       "repository": "Docleus/docleus-plugin-auth-oidc",
-      "version": "0.0.13",
-      "tag": "v0.0.13",
-      "sourceCommit": "f98c25becf1e82494668464968c851940d4870eb",
-      "sourceTree": "5f61719156577d2e272265b3bf80133b11206f5c",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-auth-oidc/releases/tag/v0.0.13",
-      "componentMetadataSha256": "023ea17fab7ae105c4bfc828cef61e6f07ba5a8de85ce4c21815c1256105ac0b"
+      "version": "0.0.14",
+      "tag": "v0.0.14",
+      "sourceCommit": "f67ad7d7ebc26667894f3ebb8ac7e12dfb3b76f0",
+      "sourceTree": "3e0df8fc9d3f50d236f99fb0863e8f18fdd63e98",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-auth-oidc/releases/tag/v0.0.14",
+      "componentMetadataSha256": "d8f566fc82374b21a0941d9e1d2fad9a7ed459812133a56121565fcb61f7d346"
     },
     {
       "repository": "Docleus/docleus-plugin-blobs-s3",
-      "version": "0.0.14",
-      "tag": "v0.0.14",
-      "sourceCommit": "23e39ba4367751dce58571546da3f58799a81249",
-      "sourceTree": "4000e1679aa8ba26516332e301a38b997f224f33",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-blobs-s3/releases/tag/v0.0.14",
-      "componentMetadataSha256": "4f5cbc66a5cac27767e267ee129e01b79898195e133c87298f8b34dd6f531f90"
+      "version": "0.0.15",
+      "tag": "v0.0.15",
+      "sourceCommit": "2d43e5dfe14271f8cca40b5b0cc539bb9b445050",
+      "sourceTree": "2edf9e2819458785532b223cb073a2c0cdc0087e",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-blobs-s3/releases/tag/v0.0.15",
+      "componentMetadataSha256": "6b00713469d7c54447b2710685fc3a020ac463e0849816224cd38c49acaaab1c"
     },
     {
       "repository": "Docleus/docleus-plugin-blocks-commonmark",
-      "version": "0.0.13",
-      "tag": "v0.0.13",
-      "sourceCommit": "d09b55ffc8bf25b3078d22d2e22d7bbe990fea2a",
-      "sourceTree": "95a8ddbdcb7deb270e5d49bfd02e9c308af0e010",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-blocks-commonmark/releases/tag/v0.0.13",
-      "componentMetadataSha256": "2e638fe10a462ff9bcac0ad43ba471e57f751ae39f4f9d1e94ef6f314202924d"
+      "version": "0.0.14",
+      "tag": "v0.0.14",
+      "sourceCommit": "a561de8dda742d1d388c289b884338afdc58cd96",
+      "sourceTree": "fbed72d16ff0879ee758918531a5f34e161f4616",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-blocks-commonmark/releases/tag/v0.0.14",
+      "componentMetadataSha256": "114d29a92c9f0996d7d1126f3cef57332afa667d2e4ae653504a795aba109b4b"
     },
     {
       "repository": "Docleus/docleus-plugin-change-requests",
-      "version": "0.0.14",
-      "tag": "v0.0.14",
-      "sourceCommit": "fdf97bc7cdde0f75122157f6ce41bc188f14d770",
-      "sourceTree": "d79ca72425cfc2cac0e3b0eb82f23f1bff5da60f",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-change-requests/releases/tag/v0.0.14",
-      "componentMetadataSha256": "98522802a5a4a549dd92421cd6856478e06f073f896587aa831452b7c77326b9"
+      "version": "0.0.15",
+      "tag": "v0.0.15",
+      "sourceCommit": "a893d5e16ea041b8fca599c9fb4a4619a5b8dc8a",
+      "sourceTree": "cd39c9ba93bf70f2e1b40b86b430f7c3279234f6",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-change-requests/releases/tag/v0.0.15",
+      "componentMetadataSha256": "0f8fe1bbc346487b5b36978bd5ecd68e564a744253cf5cc91d80cd18b26a1d42"
     },
     {
       "repository": "Docleus/docleus-plugin-collab",
-      "version": "0.0.13",
-      "tag": "v0.0.13",
-      "sourceCommit": "cf84b72f141e619ef20a42cc711e10fc0d241fe1",
-      "sourceTree": "9731a7fabeb29dba38cd39b398b3fc712e5c375e",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-collab/releases/tag/v0.0.13",
-      "componentMetadataSha256": "3f8c1bff3392143f5bee4b1504fd70c5cff51dd7e8539216d2122c2a15cda6f8"
+      "version": "0.0.14",
+      "tag": "v0.0.14",
+      "sourceCommit": "a33b5fc4facafc7ef873348a0811833ca0e5acab",
+      "sourceTree": "5019d8554cd1c77f5e8d239d67cc94c553cb1820",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-collab/releases/tag/v0.0.14",
+      "componentMetadataSha256": "bc7733efd56b59e9a486fe286c830adf93da961b5f565d176ea45e348dc234b5"
     },
     {
       "repository": "Docleus/docleus-plugin-editor",
-      "version": "0.0.13",
-      "tag": "v0.0.13",
-      "sourceCommit": "a021df960eff6b8cb0d0e47a71218a8d72dbf692",
-      "sourceTree": "5999712c75b2ece5f9895c56f784ddf8594c667c",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-editor/releases/tag/v0.0.13",
-      "componentMetadataSha256": "769f96c76d11a13054f7567f402331edc19707cb3912ec63cf0085855f748635"
+      "version": "0.0.14",
+      "tag": "v0.0.14",
+      "sourceCommit": "14deb892049f5a06045747760a4d12dcdcc1e4c7",
+      "sourceTree": "ae6ace5b08ad1d7d0def99c12bb0261677aac1ae",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-editor/releases/tag/v0.0.14",
+      "componentMetadataSha256": "840beea516ba5f30e531336e8abc9a8ec0ec82717d4632ebf3b2baa4c004a74b"
     },
     {
       "repository": "Docleus/docleus-plugin-llms-txt",
-      "version": "0.0.13",
-      "tag": "v0.0.13",
-      "sourceCommit": "d8ca1a9daadc059735dca6ed775ffd6dfcb265ec",
-      "sourceTree": "89d4e6e98813d3e3d254adc86ed9e45b2d147b59",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-llms-txt/releases/tag/v0.0.13",
-      "componentMetadataSha256": "04e56be162b197ef650c70f9d3e1cccf53d28a9f9e1d41a498b3d9daeb2aceaa"
+      "version": "0.0.14",
+      "tag": "v0.0.14",
+      "sourceCommit": "1a329b51382a620c1e73e84b9f25f4729337923e",
+      "sourceTree": "5e9c66fa7c22c5343480ed49fab67cffb513e9ff",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-llms-txt/releases/tag/v0.0.14",
+      "componentMetadataSha256": "d3fb1198c5c53d8f1cd92df4ce72a042f326785e82c67a0dfb962fca39fbe55c"
     },
     {
       "repository": "Docleus/docleus-plugin-mermaid",
-      "version": "0.0.13",
-      "tag": "v0.0.13",
-      "sourceCommit": "f73408ca6b90285e41ba3e3edb2c81a3018a6893",
-      "sourceTree": "9cb7eca581ffa5d7201373d455768577d567ac28",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-mermaid/releases/tag/v0.0.13",
-      "componentMetadataSha256": "2d2d9745f7a059e3020c43a17ae35a24637bd81c5448bc9ee0f6bae34a65ae0a"
+      "version": "0.0.14",
+      "tag": "v0.0.14",
+      "sourceCommit": "d954ee15853fac62a12e4debe502461f8bd141d4",
+      "sourceTree": "0ccb36adc96c83cca7470b730ccaffb099040a23",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-mermaid/releases/tag/v0.0.14",
+      "componentMetadataSha256": "5dd555a929728741485444dd9b41ba2cb956bd22e1bac22f46848c8f0a498fa8"
     },
     {
       "repository": "Docleus/docleus-plugin-search-db",
-      "version": "0.0.13",
-      "tag": "v0.0.13",
-      "sourceCommit": "3253990016ae15b6dc05e6a2e9daf101049ec7e1",
-      "sourceTree": "c94e8129168fc094d67efcd00675fea00626c851",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-search-db/releases/tag/v0.0.13",
-      "componentMetadataSha256": "26d96bab7ffbbbb55a26829b4f4eb8996118957514c7e09b3a591277007da7a3"
+      "version": "0.0.14",
+      "tag": "v0.0.14",
+      "sourceCommit": "5f007abadc5112776e099f3ac5a1810ce8d511c6",
+      "sourceTree": "b6cb121cb783dc545872dc5995ebbc9056bc6328",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-search-db/releases/tag/v0.0.14",
+      "componentMetadataSha256": "c9f609d75d2e161be5a66bf1f00beb41d77169ea2aaeff026337234b9249a228"
     },
     {
       "repository": "Docleus/docleus-plugin-template",
-      "version": "0.0.13",
-      "tag": "v0.0.13",
-      "sourceCommit": "4d23441299b88256bd8ae40dea8f29d4528371a0",
-      "sourceTree": "b8875366776769039474326d3f6be18ed330983d",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-template/releases/tag/v0.0.13",
-      "componentMetadataSha256": "1425f883c2146d1ef3461443dbba794fbe17d6f218f5aa686df242fdf090e172"
+      "version": "0.0.14",
+      "tag": "v0.0.14",
+      "sourceCommit": "67c4d16d09933ae2f059431c94d7532069459cf3",
+      "sourceTree": "2bcfab6a8ed7ac44bc2a337c25af1eb053d13f21",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-template/releases/tag/v0.0.14",
+      "componentMetadataSha256": "acd3ade489ec898e3b5f6c58d06269bc82335e36f397e4a4a1e5ebf269de1d57"
     },
     {
       "repository": "Docleus/docleus-plugin-theme-default",
-      "version": "0.0.13",
-      "tag": "v0.0.13",
-      "sourceCommit": "d4a0df572b716712b0921e7eb9032c0d567dd020",
-      "sourceTree": "9854f09d833ea724de0e83829f9668bb179064af",
-      "releaseUrl": "https://github.com/Docleus/docleus-plugin-theme-default/releases/tag/v0.0.13",
-      "componentMetadataSha256": "f3f97f04d2a29bf96bf4e7eb391314d955698402ab9b5e5af7cde8c616fda09c"
+      "version": "0.0.14",
+      "tag": "v0.0.14",
+      "sourceCommit": "a77bcea4aea07b0fc7b897f4b46682a0481041b0",
+      "sourceTree": "fc15bb4bc26fb3d4db19e8fde16569081bebb501",
+      "releaseUrl": "https://github.com/Docleus/docleus-plugin-theme-default/releases/tag/v0.0.14",
+      "componentMetadataSha256": "bffd5ab2a5e37f1e0fe1175dccbc38724b950cdeaeabc3f38504a083f31b5f36"
     }
   ]
 }

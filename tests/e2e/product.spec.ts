@@ -196,12 +196,17 @@ const siteUrl = `/sites/${ORG_SLUG}/${SITE_SLUG}/`;
 test("the space is published to a site that shows the merged page", async () => {
   // Publishing starts from the space's top bar; the first publish names the address.
   await alice.goto(spacePath);
-  await bar(alice).getByRole("button", { name: /^Publish/ }).click();
+  await bar(alice)
+    .getByRole("button", { name: /^Publish/ })
+    .click();
   const publish = alice.getByRole("dialog", { name: "Publish this space" });
   await publish.getByLabel("Site address").fill(SITE_SLUG);
   await publish.getByRole("button", { name: "Publish", exact: true }).click();
   await expect(
-    alice.getByRole("status").filter({ hasText: /^Published / }).first(),
+    alice
+      .getByRole("status")
+      .filter({ hasText: /^Published / })
+      .first(),
   ).toBeVisible();
   await expect(bar(alice).getByRole("button", { name: "Live" })).toBeVisible();
 
@@ -272,4 +277,52 @@ test("the admin installs a plugin at runtime and uninstalls it", async () => {
     alice.getByLabel(`Enable ${FLOW_PLUGINS[0] ?? ""}`),
   ).toBeVisible();
   await expect(alice.getByLabel(`Enable ${INSTALLABLE}`)).toHaveCount(0);
+});
+
+test("a title save keeps a stale editor from overwriting another author's body", async () => {
+  const spaceApi = `/api${spacePath}`;
+  for (const plugin of [
+    "@docleus/plugin-change-requests",
+    "@docleus/plugin-collab",
+  ]) {
+    const response = await alice.request.put(`${spaceApi}/plugins`, {
+      data: { plugin, enabled: false },
+    });
+    expect(response.ok()).toBe(true);
+  }
+  await alice.goto(`${pagePath}?edit=1`);
+  await bob.goto(`${pagePath}?edit=1`);
+  await expect(editorBody(alice)).toBeVisible();
+  await expect(editorBody(bob)).toBeVisible();
+  const newer = "Bob saved this paragraph while Alice had the older body.";
+  await editorBody(bob).focus();
+  await bob.keyboard.press("ControlOrMeta+End");
+  await bob.keyboard.press("Enter");
+  await bob.keyboard.type(newer);
+  await save(bob);
+  const titleSaved = alice.waitForResponse(
+    (response) =>
+      response.request().method() === "PATCH" &&
+      response.url().includes(`/api${pagePath}`),
+  );
+  await alice.locator("h1.title").fill("Renamed by Alice");
+  await alice.locator("h1.title").press("Enter");
+  expect((await titleSaved).ok()).toBe(true);
+  const conflict = alice.waitForResponse(
+    (response) =>
+      response.request().method() === "PUT" &&
+      response.url().includes(`/api${pagePath}/body`),
+  );
+  await editorBody(alice).focus();
+  await alice.keyboard.press("ControlOrMeta+End");
+  await alice.keyboard.press("Enter");
+  await alice.keyboard.type("Alice's stale draft");
+  await alice.keyboard.press("ControlOrMeta+s");
+  expect((await conflict).status()).toBe(409);
+  await expect(alice.locator(".bar .save-state")).toContainText("Save failed");
+  const saved = await alice.request.get(`/api${pagePath}`);
+  expect(saved.ok()).toBe(true);
+  const stored = JSON.stringify(await saved.json());
+  expect(stored).toContain(newer);
+  expect(stored).not.toContain("Alice's stale draft");
 });

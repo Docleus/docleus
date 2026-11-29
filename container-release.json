@@ -1,6 +1,6 @@
 {
-  "version": "0.0.15",
-  "sourceSha256": "203408150449bbd04b4092da372ed0ea0aa483bfc7ee8a85c3c789b3c0d370ff",
-  "sourceCommit": "5a02b45f501f2c98a7b365438643f9179a751355",
+  "version": "0.0.16",
+  "sourceSha256": "f394ea9b23b3a257269314ce1773047795eeff8314ef13a70955e8f5c53cf2b0",
+  "sourceCommit": "12f0bb44c135f8946c0e67299a0276e39ad31f9d",
   "nodeImage": "node:24-alpine@sha256:8a32c8cf649a49915a66e81e7a609223c708d0adabf288ee3f4077d765542f85"
 }

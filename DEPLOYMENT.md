@@ -34,20 +34,20 @@ organization does not use under Settings, Plugins.
 ## Build the image
 
 The prebuilt image needs no source checkout. Once the release includes
-`container-0.0.16.json`, download `compose.small.yaml` from the same release and
+`container-0.0.17.json`, download `compose.small.yaml` from the same release and
 run `docker compose -f compose.small.yaml pull`. The default image is
-`ghcr.io/docleus/docleus:0.0.16`; the container record's `reference` pins its digest.
+`ghcr.io/docleus/docleus:0.0.17`; the container record's `reference` pins its digest.
 
-To build locally, download the complete `docleus-0.0.16-sources.tar.gz` release
+To build locally, download the complete `docleus-0.0.17-sources.tar.gz` release
 asset and verify it against `SHA256SUMS`. GitHub's automatic source archives
 contain only this repository and cannot build the image. Extract the complete
 asset, then run from its root, where every repository sits side by side:
 
 ```sh
-docker build -f docleus/Dockerfile -t docleus:0.0.16 .
+docker build -f docleus/Dockerfile -t docleus:0.0.17 .
 # behind a registry mirror:
-docker build -f docleus/Dockerfile --build-arg NPM_REGISTRY=https://registry.npmmirror.com -t docleus:0.0.16 .
-export DOCLEUS_IMAGE=docleus:0.0.16
+docker build -f docleus/Dockerfile --build-arg NPM_REGISTRY=https://registry.npmmirror.com -t docleus:0.0.17 .
+export DOCLEUS_IMAGE=docleus:0.0.17
 cd docleus
 ```
 
@@ -69,11 +69,11 @@ pins while the product sources remain frozen in that archive.
 The pinned Node base image is unchanged. Image validation and publication use
 separate workflow runs after review of the source and publication scope.
 
-With matching `0.0.16` source pins, native Linux AMD64 and ARM64 runners each build
+With matching `0.0.17` source pins, native Linux AMD64 and ARM64 runners each build
 an image, run the small Compose smoke including restart persistence, and push the
 tested image under a candidate tag. Only after both pass does the workflow assemble
-`ghcr.io/docleus/docleus:0.0.16`.
-It uploads `container-0.0.16.json`, Compose files, `default.env.example`, and
+`ghcr.io/docleus/docleus:0.0.17`.
+It uploads `container-0.0.17.json`, Compose files, `default.env.example`, and
 `container-SHA256SUMS` to the release. The original source assets stay unchanged.
 The workflow refuses to replace an existing container record. Release metadata
 records the source commit and the separate workflow commit.
@@ -200,9 +200,9 @@ Migrations run at boot. To run them without serving, for example before starting
 
 Plugins installed at runtime stay installed across upgrades. If one's `engines.docleus` range excludes the new platform version, the instance refuses to start (`plugin/engines-mismatch`): upgrade or uninstall that plugin first, or remove its row from `docleus.yaml`.
 
-Distribution `0.0.16` uses core/SDK `0.0.14`. Official components are `0.0.14`, except change requests and S3 blobs at `0.0.15`. Search requires `>=0.0.14 <0.0.15` for durable site-deletion events and repaired index replay. CommonMark and change requests retain `>=0.0.13 <0.0.15`. Collaboration and S3 blobs retain `>=0.0.10 <0.0.15`. Other components retain `>=0.0.1 <0.0.15`.
+Distribution `0.0.17` uses core/SDK `0.0.15`. Official components are `0.0.15`, except change requests and S3 blobs at `0.0.16`. Search retains `>=0.0.14 <0.0.16`. CommonMark and change requests retain `>=0.0.13 <0.0.16`. Collaboration and S3 blobs retain `>=0.0.10 <0.0.16`. Other components retain `>=0.0.1 <0.0.16`.
 
-Title saves retain the displayed body's revision so concurrent body changes are rejected as conflicts. A missing publication manifest aborts blob collection. Search projections replay deletion events after upgrade, and collector scheduling resets legacy orphan schedules once. First publication requires a merged main revision and a failed build can be retried using its existing site.
+Account setup and account/member critical sections now use shared database transactions. Concurrent web instances preserve one initial administrator and retain the final administrator or organization owner. Invitation grant failures roll back account creation and invitation consumption, allowing the invitation to be retried. Organization settings and invitation views reset on navigation, plugin controls report failed writes and reload organization frontends, and command search restores keyboard focus.
 
 OIDC subject bindings now include the source id and issuer URL. Existing bindings without an issuer reconnect only through the existing verified-email linking rule. Before upgrading, ensure affected accounts can use a verified-email sign-in or a local password. Changing an issuer cannot inherit the old issuer's subject bindings. Connected collaboration clients revalidate their login session on every incoming message and before receiving broadcasts, so revocation and expiry terminate active and passive access.
 

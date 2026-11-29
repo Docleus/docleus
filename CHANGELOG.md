@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.0.16 - 2026-11-29
+
+This patch repairs sixteen reviewed defects in editing, publication, Markdown import/export, search, plugin settings, blob collection and deployment.
+
+- Preserve the displayed body's base revision through title saves, so a stale editor receives a conflict and retains another author's saved text.
+- Abort blob collection when a retained publication's file manifest cannot be read completely.
+- Preserve nested SUMMARY pages, parsed heading titles and literal navigation labels through Markdown directory round trips.
+- Discard obsolete frontend responses before changing the current space's plugins.
+- Detect pending publication changes across every configured space, support first-publication retries and show readable publication status on organization cards.
+- Serialize site creation with organization deletion and record site removal durably for dependent projections.
+- Remove deleted space and site search documents and replay repaired projections during upgrade.
+- Distinguish explicit plugin enablement overrides from inherited values.
+- Forward S3 prefixes and temporary-credential session tokens, and complete the hosted-storage Compose instructions.
+- Commit collector schedules with their queued jobs, recover legacy orphan schedules and retry successor enqueue failures.
+- Show embedded-editor save failures when the host omits its status callback.
+
+### Components and upgrade
+
+Core/SDK and all twenty core packages use 0.0.14. Plugins and template use 0.0.14, except change requests and S3 blobs at 0.0.15. Search requires core/SDK 0.0.14. Other components retain independently tested minimums. Upgrade the complete bundled image after consistent database, blob and configuration backups and review runtime-installed overrides.
+
 ## 0.0.15 - 2026-11-29
 
 ### Patch fixes

@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.0.17 - 2026-11-30
+
+### Fixes
+
+- Run initial account setup and account/member critical sections inside shared database transactions. Concurrent web instances preserve one initial administrator and retain the last instance administrator or organization owner. Failed invitation grants roll back account creation and invitation consumption together.
+- Reset organization settings and invitation forms when their route identity changes. Pending data from the previous organization or invitation cannot remain actionable during navigation.
+- Display plugin-setting write failures, allow retries and disable controls during pending writes.
+- Reload organization frontend registrations after enablement saves, immediately mounting and disposing plugin settings pages and search providers.
+- Return keyboard focus to the command-search trigger when closing the palette.
+
+### Components and upgrade
+
+Core/SDK and all twenty core packages use 0.0.15. Plugins and template use 0.0.15, except change requests and S3 blobs at 0.0.16. Each component retains its independently tested minimum core version. Upgrade the complete bundled image after consistent database, blob and configuration backups and review runtime-installed overrides.
+
 ## 0.0.16 - 2026-11-29
 
 This patch repairs sixteen reviewed defects in editing, publication, Markdown import/export, search, plugin settings, blob collection and deployment.
